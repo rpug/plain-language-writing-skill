@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plain Language Writing"
+  short_description: "Write and revise content in clear plain language."
+  default_prompt: "Rewrite this for plain language while preserving meaning, legal effect, and required details:"
